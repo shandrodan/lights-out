@@ -1,8 +1,8 @@
 {
   "category": "games",
-  "short_description": "Racing-style reaction game: five red lights, then lights out. Press Start as fast as you can.",
-  "description": "Five red lights come on one per second, hold for a random moment, then go out together. Press Start the instant they go out and see your reaction time in seconds. Press before they go out and it's a jump start.\n\n- Pixel-art start screen, chequered flag wipe and a lights gantry, all animated by the bar itself\n- Reaction time to the millisecond, from the key going down\n- Your personal best is kept between launches and flashes green when you beat it\n- Start (or the wheel press) plays and stops the clock; Back leaves",
-  "changelog": "First release: five-light start, reaction timer, jump start and personal best.",
+  "short_description": "Five red lights come on, then go out. Hit Start the moment they do. Too early and it's a jump start.",
+  "description": "Five red lights come on one per second. They hold for a random moment, then all go out together. That's your cue. Hit Start as fast as you can and the bar shows your reaction time to the millisecond.\n\nPress before they go out and it's a jump start. You get a big yellow JUMP and you go again.\n\nYour best time stays between launches. Beat it and the number turns green for a couple of seconds, which is honestly the best part.\n\nI drew every screen by hand first: the START screen with its green signal, the chequered flag, the gantry and the JUMP. The bar plays all the motion itself, so the lights come on a second apart instead of whenever the script gets around to it.\n\n## Controls\n\n- **Start or OK:** start a race, stop the clock, go back to the start screen\n- **Back:** leave the app, or cancel a race that's running",
+  "changelog": "First version. The five lights, the reaction timer, jump starts and your personal best.",
   "screenshots": [
     "screenshots/front-14.png",
     "screenshots/front-1.png",
