@@ -1,6 +1,6 @@
 # Lights Out: project spec
 
-An F1-style five-light reaction game for the BUSY Bar front screen (72 × 16). Five red lights come on one per
+A racing-style five-light reaction game for the BUSY Bar front screen (72 × 16). Five red lights come on one per
 second, hold for a random time, then go out together. Press Start as fast as you can. Press before they go out and
 it's a jump start.
 

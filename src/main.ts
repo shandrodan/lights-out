@@ -2,7 +2,7 @@ import { device } from "@shared/device";
 import manifest from "./appmeta/manifest.json";
 
 /**
- * Lights Out: an F1-style five-light reaction game.
+ * Lights Out: a racing-style five-light reaction game.
  *
  * Every motion is played by the firmware from src/animations/*.anim (baked from the v1 prototype by
  * tools/build-anims.mjs). This script only picks which section plays when, times the random hold before lights

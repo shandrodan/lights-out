@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents working on `Lights Out` (`io.github.shandrodan.lights-out`), an F1-style five-light reaction game for the BUSY Bar. Read [docs/PROJECT.md](docs/PROJECT.md) first. See [README.md](./README.md) for the full build, packaging and manifest reference.
+Instructions for AI coding agents working on `Lights Out` (`io.github.shandrodan.lights-out`), a racing-style five-light reaction game for the BUSY Bar. Read [docs/PROJECT.md](docs/PROJECT.md) first. See [README.md](./README.md) for the full build, packaging and manifest reference.
 
 ## Animations
 

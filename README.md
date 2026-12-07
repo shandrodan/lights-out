@@ -1,6 +1,6 @@
 # Lights Out
 
-An F1-style five-light reaction game for BUSY Bar. Press Start, watch the flag, then five red lights come on one per
+A racing-style five-light reaction game for BUSY Bar. Press Start, watch the flag, then five red lights come on one per
 second. When they all go out, press Start as fast as you can. Press too early and it's a jump start. Your best time
 is kept.
 
